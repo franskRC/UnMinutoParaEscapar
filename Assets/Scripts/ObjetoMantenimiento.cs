@@ -2,7 +2,8 @@ using UnityEngine;
 
 public class ObjetoMantenimiento : MonoBehaviour
 {
-    public string tipoObjeto; // "LlaveInglesa", "Mecanismo" o "Generador"
+    public string tipoObjeto; // "Tarjeta", "LlaveInglesa", "Mecanismo" o "Generador"
+    public bool recogerAlTocar = false; // Actívalo si quieres que la Tarjeta se recoja sin pulsar E
     public SpriteRenderer spriteVisual;
     public GameObject contornoRojo; // Opcional: asigna aquí el contorno rojo si tiene
 
@@ -40,43 +41,56 @@ public class ObjetoMantenimiento : MonoBehaviour
 
     private void Update()
     {
-        if (jugadorCerca && Input.GetKeyDown(KeyCode.E))
+        if (Time.timeScale > 0f && jugadorCerca && !recogerAlTocar && Input.GetKeyDown(KeyCode.E))
         {
-            NivelManager manager = FindAnyObjectByType<NivelManager>();
+            EjecutarAccion();
+        }
+    }
 
-            if (tipoObjeto == "LlaveInglesa")
+    private void EjecutarAccion()
+    {
+        NivelManager manager = FindAnyObjectByType<NivelManager>();
+
+        if (tipoObjeto == "Tarjeta")
+        {
+            manager?.GuardarAvance("tieneTarjeta");
+            if (contornoRojo != null) contornoRojo.SetActive(false);
+            Debug.Log("Tarjeta obtenida.");
+            Destroy(gameObject);
+        }
+        else if (tipoObjeto == "LlaveInglesa")
+        {
+            manager?.GuardarAvance("tieneLlaveInglesa");
+            if (contornoRojo != null) contornoRojo.SetActive(false);
+            Debug.Log("Llave inglesa obtenida.");
+            Destroy(gameObject);
+        }
+        else if (tipoObjeto == "Mecanismo")
+        {
+            if (PlayerPrefs.GetInt("tieneLlaveInglesa", 0) == 1)
             {
-                PlayerPrefs.SetInt("tieneLlaveInglesa", 1);
-                PlayerPrefs.Save();
-                Destroy(gameObject);
+                manager?.GuardarAvance("mecanismoReparado");
+                if (spriteVisual != null) spriteVisual.color = Color.green;
+                if (contornoRojo != null) contornoRojo.SetActive(false);
+                Debug.Log("Mecanismo reparado.");
             }
-            else if (tipoObjeto == "Mecanismo")
+            else
             {
-                if (PlayerPrefs.GetInt("tieneLlaveInglesa", 0) == 1)
-                {
-                    manager.GuardarAvance("mecanismoReparado");
-                    if (spriteVisual != null) spriteVisual.color = Color.green;
-                    if (contornoRojo != null) contornoRojo.SetActive(false);
-                    Debug.Log("Mecanismo reparado.");
-                }
-                else
-                {
-                    Debug.Log("Necesitas la llave inglesa para reparar este mecanismo.");
-                }
+                Debug.Log("Necesitas la llave inglesa para reparar este mecanismo.");
             }
-            else if (tipoObjeto == "Generador")
+        }
+        else if (tipoObjeto == "Generador")
+        {
+            if (PlayerPrefs.GetInt("mecanismoReparado", 0) == 1)
             {
-                if (PlayerPrefs.GetInt("mecanismoReparado", 0) == 1)
-                {
-                    manager.GuardarAvance("generadorActivo");
-                    if (spriteVisual != null) spriteVisual.color = Color.green;
-                    if (contornoRojo != null) contornoRojo.SetActive(false);
-                    Debug.Log("Generador encendido.");
-                }
-                else
-                {
-                    Debug.Log("Debes reparar el mecanismo antes de encender el generador.");
-                }
+                manager?.GuardarAvance("generadorActivo");
+                if (spriteVisual != null) spriteVisual.color = Color.green;
+                if (contornoRojo != null) contornoRojo.SetActive(false);
+                Debug.Log("Generador encendido.");
+            }
+            else
+            {
+                Debug.Log("Debes reparar el mecanismo antes de encender el generador.");
             }
         }
     }
@@ -86,6 +100,10 @@ public class ObjetoMantenimiento : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             jugadorCerca = true;
+            if (recogerAlTocar)
+            {
+                EjecutarAccion();
+            }
         }
     }
 

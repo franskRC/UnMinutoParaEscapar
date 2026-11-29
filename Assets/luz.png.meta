@@ -1,0 +1,1523 @@
+fileFormatVersion: 2
+guid: 009663e0b5705244b858e265ba568e67
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7149949075009146070
+    second: luz_0
+  - first:
+      213: 2169029895646636741
+    second: luz_1
+  - first:
+      213: -4329741061988564305
+    second: luz_2
+  - first:
+      213: -1163288938741587647
+    second: luz_3
+  - first:
+      213: -4917842352663791369
+    second: luz_4
+  - first:
+      213: 7232737670214372567
+    second: luz_5
+  - first:
+      213: 1001445583964636660
+    second: luz_6
+  - first:
+      213: 2197726220375417797
+    second: luz_7
+  - first:
+      213: -5226792111816773238
+    second: luz_8
+  - first:
+      213: 5302656818835790701
+    second: luz_9
+  - first:
+      213: -3384509050058201541
+    second: luz_10
+  - first:
+      213: 8918767891720221637
+    second: luz_11
+  - first:
+      213: 4981247955294651154
+    second: luz_12
+  - first:
+      213: -4579548591735877318
+    second: luz_13
+  - first:
+      213: -4554101479539220163
+    second: luz_14
+  - first:
+      213: -4139493168463954293
+    second: luz_15
+  - first:
+      213: 7767230110292044374
+    second: luz_16
+  - first:
+      213: -1702055454794970821
+    second: luz_17
+  - first:
+      213: 4995422663903091351
+    second: luz_18
+  - first:
+      213: -2938525406085609285
+    second: luz_19
+  - first:
+      213: -7471124053069462119
+    second: luz_20
+  - first:
+      213: 7915287779353353252
+    second: luz_21
+  - first:
+      213: -966428501154362317
+    second: luz_22
+  - first:
+      213: -8310420669463720619
+    second: luz_23
+  - first:
+      213: -6303890790001326786
+    second: luz_24
+  - first:
+      213: -7103256982914407721
+    second: luz_25
+  - first:
+      213: 9187034165140092608
+    second: luz_26
+  - first:
+      213: -772086510688790302
+    second: luz_27
+  - first:
+      213: 7059034386960246597
+    second: luz_28
+  - first:
+      213: 3462436241205175736
+    second: luz_29
+  - first:
+      213: 5483107574139645702
+    second: luz_30
+  - first:
+      213: -3095624947626667667
+    second: luz_31
+  - first:
+      213: 4224672910922410953
+    second: luz_32
+  - first:
+      213: 3088061060923469359
+    second: luz_33
+  - first:
+      213: 8037339527792634587
+    second: luz_34
+  - first:
+      213: 5835959793280828955
+    second: luz_35
+  - first:
+      213: 1371969137992374622
+    second: luz_36
+  - first:
+      213: 7146427257622650029
+    second: luz_37
+  - first:
+      213: 8909171904441885821
+    second: luz_38
+  - first:
+      213: -876838576822492804
+    second: luz_39
+  - first:
+      213: -4703532345324378861
+    second: luz_40
+  - first:
+      213: 7384016692114745645
+    second: luz_41
+  - first:
+      213: 9132352242451124935
+    second: luz_42
+  - first:
+      213: -8826484680834182393
+    second: luz_43
+  - first:
+      213: 4859044774244504896
+    second: luz_44
+  - first:
+      213: -6909160596127663454
+    second: luz_45
+  - first:
+      213: -6536531432582367801
+    second: luz_46
+  - first:
+      213: -3101298796098940692
+    second: luz_47
+  - first:
+      213: -5653004927515139696
+    second: luz_48
+  - first:
+      213: -8025099155562274463
+    second: luz_49
+  - first:
+      213: 2783781847446933371
+    second: luz_50
+  - first:
+      213: -7701960203146274892
+    second: luz_51
+  - first:
+      213: -3947736362119552659
+    second: luz_52
+  - first:
+      213: 11495838506610100
+    second: luz_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: luz_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1792
+        height: 2388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2372f5c23746cc90800000000000000
+      internalID: -7149949075009146070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 2064
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca6835b231f91e10800000000000000
+      internalID: 2169029895646636741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1911
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2cfbea17ba9e3c0800000000000000
+      internalID: -4329741061988564305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_3
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1005
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141aa23afda2bdfe0800000000000000
+      internalID: -1163288938741587647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_4
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 936
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f87a14af6050cbb0800000000000000
+      internalID: -4917842352663791369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_5
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 929
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcc6b22798df5460800000000000000
+      internalID: 7232737670214372567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_6
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 796
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f58816e379d5ed00800000000000000
+      internalID: 1001445583964636660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_7
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 771
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3e9077a54ef7e10800000000000000
+      internalID: 2197726220375417797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_8
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 752
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f85c5444b677b0800000000000000
+      internalID: -5226792111816773238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_9
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 740
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b92843842d69940800000000000000
+      internalID: 5302656818835790701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_10
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 701
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36af2c63fec701d0800000000000000
+      internalID: -3384509050058201541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_11
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 690
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3b424d424d5cb70800000000000000
+      internalID: 8918767891720221637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_12
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 693
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2138a71af92f02540800000000000000
+      internalID: 4981247955294651154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_13
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 684
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3151fdb1dc2270c0800000000000000
+      internalID: -4579548591735877318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_14
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 671
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31ebf045d49cc0c0800000000000000
+      internalID: -4554101479539220163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_15
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 665
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ebc8f25e09d86c0800000000000000
+      internalID: -4139493168463954293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_16
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 648
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aecacf1aebacb60800000000000000
+      internalID: 7767230110292044374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_17
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 630
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b390eece4951168e0800000000000000
+      internalID: -1702055454794970821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_18
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 636
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a11e8227e435540800000000000000
+      internalID: 4995422663903091351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_19
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 626
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb88ece46b24837d0800000000000000
+      internalID: -2938525406085609285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_20
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 617
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9950be7e14c315890800000000000000
+      internalID: -7471124053069462119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_21
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 626
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cd85f5c40c8dd60800000000000000
+      internalID: 7915287779353353252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_22
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 608
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c81e7066e8692f0800000000000000
+      internalID: -966428501154362317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_23
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 611
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d0d8e7e647bac80800000000000000
+      internalID: -8310420669463720619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_24
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 608
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e354d17d9b41488a0800000000000000
+      internalID: -6303890790001326786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_25
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 611
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2e211a8692c6d90800000000000000
+      internalID: -7103256982914407721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_26
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 597
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c67d80f5e6ee7f70800000000000000
+      internalID: 9187034165140092608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_27
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 599
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e81682c86ff845f0800000000000000
+      internalID: -772086510688790302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_28
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 553
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5476804ef5ab6f160800000000000000
+      internalID: 7059034386960246597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_29
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 562
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b52976aa6b0d0030800000000000000
+      internalID: 3462436241205175736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_30
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 559
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fe8d5b949e71c40800000000000000
+      internalID: 5483107574139645702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_31
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 545
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6110eee2812a05d0800000000000000
+      internalID: -3095624947626667667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_32
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 543
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbeeb311ad01aa30800000000000000
+      internalID: 4224672910922410953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_33
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 533
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e2f057c2ffada20800000000000000
+      internalID: 3088061060923469359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_34
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 530
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda294587bd5a8f60800000000000000
+      internalID: 8037339527792634587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_35
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 521
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1647f1038e7df050800000000000000
+      internalID: 5835959793280828955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_36
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 507
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5995d879a63a0310800000000000000
+      internalID: 1371969137992374622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_37
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 505
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac54c73ab53d2360800000000000000
+      internalID: 7146427257622650029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_38
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 483
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74262fe4acb3ab70800000000000000
+      internalID: 8909171904441885821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_39
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 485
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71e227c5f7d4d3f0800000000000000
+      internalID: -876838576822492804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_40
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 474
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31561679042b9beb0800000000000000
+      internalID: -4703532345324378861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_41
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 445
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29ed0d2f0c497660800000000000000
+      internalID: 7384016692114745645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_42
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 429
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c29a0faaf1acbe70800000000000000
+      internalID: 9132352242451124935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_43
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 412
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703937f82f6028580800000000000000
+      internalID: -8826484680834182393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_44
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 420
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045df845a7bce6340800000000000000
+      internalID: 4859044774244504896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_45
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 402
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa3fab4b0bbd10a0800000000000000
+      internalID: -6909160596127663454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_46
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 406
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5b0c94b439945a0800000000000000
+      internalID: -6536531432582367801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_47
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 398
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce01d242d29f5f4d0800000000000000
+      internalID: -3101298796098940692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_48
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 381
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0916de528fd7c81b0800000000000000
+      internalID: -5653004927515139696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_49
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 344
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1616c6936de11a090800000000000000
+      internalID: -8025099155562274463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_50
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 0
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f414557daf1a620800000000000000
+      internalID: 2783781847446933371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_51
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7554180042d1590800000000000000
+      internalID: -7701960203146274892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_52
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61a8f4d1b2d639c0800000000000000
+      internalID: -3947736362119552659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luz_53
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bde49a7767d82000800000000000000
+      internalID: 11495838506610100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      luz_0: -7149949075009146070
+      luz_1: 2169029895646636741
+      luz_10: -3384509050058201541
+      luz_11: 8918767891720221637
+      luz_12: 4981247955294651154
+      luz_13: -4579548591735877318
+      luz_14: -4554101479539220163
+      luz_15: -4139493168463954293
+      luz_16: 7767230110292044374
+      luz_17: -1702055454794970821
+      luz_18: 4995422663903091351
+      luz_19: -2938525406085609285
+      luz_2: -4329741061988564305
+      luz_20: -7471124053069462119
+      luz_21: 7915287779353353252
+      luz_22: -966428501154362317
+      luz_23: -8310420669463720619
+      luz_24: -6303890790001326786
+      luz_25: -7103256982914407721
+      luz_26: 9187034165140092608
+      luz_27: -772086510688790302
+      luz_28: 7059034386960246597
+      luz_29: 3462436241205175736
+      luz_3: -1163288938741587647
+      luz_30: 5483107574139645702
+      luz_31: -3095624947626667667
+      luz_32: 4224672910922410953
+      luz_33: 3088061060923469359
+      luz_34: 8037339527792634587
+      luz_35: 5835959793280828955
+      luz_36: 1371969137992374622
+      luz_37: 7146427257622650029
+      luz_38: 8909171904441885821
+      luz_39: -876838576822492804
+      luz_4: -4917842352663791369
+      luz_40: -4703532345324378861
+      luz_41: 7384016692114745645
+      luz_42: 9132352242451124935
+      luz_43: -8826484680834182393
+      luz_44: 4859044774244504896
+      luz_45: -6909160596127663454
+      luz_46: -6536531432582367801
+      luz_47: -3101298796098940692
+      luz_48: -5653004927515139696
+      luz_49: -8025099155562274463
+      luz_5: 7232737670214372567
+      luz_50: 2783781847446933371
+      luz_51: -7701960203146274892
+      luz_52: -3947736362119552659
+      luz_53: 11495838506610100
+      luz_6: 1001445583964636660
+      luz_7: 2197726220375417797
+      luz_8: -5226792111816773238
+      luz_9: 5302656818835790701
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

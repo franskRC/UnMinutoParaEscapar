@@ -9,6 +9,7 @@ public class MenuPrincipal : MonoBehaviour
     {
         // Reinicia los datos de partida antes de reproducir la intro
         PlayerPrefs.DeleteAll();
+        PlayerPrefs.SetInt("vidasRestantes", 3);
         PlayerPrefs.Save();
         SceneManager.LoadScene("Intro");
     }
