@@ -1,0 +1,405 @@
+fileFormatVersion: 2
+guid: fbfe71b60e4f32b4795245e6a1e4eea6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 211931141444446911
+    second: "Marco industrial dorado de p\xEDxeles_0"
+  - first:
+      213: 8053709811188785930
+    second: "Marco industrial dorado de p\xEDxeles_1"
+  - first:
+      213: -5389675947730138830
+    second: "Marco industrial dorado de p\xEDxeles_2"
+  - first:
+      213: -8221107325466619994
+    second: "Marco industrial dorado de p\xEDxeles_3"
+  - first:
+      213: -6212396370867742500
+    second: "Marco industrial dorado de p\xEDxeles_4"
+  - first:
+      213: 1902541147680097297
+    second: "Marco industrial dorado de p\xEDxeles_5"
+  - first:
+      213: 5845801760171225695
+    second: "Marco industrial dorado de p\xEDxeles_6"
+  - first:
+      213: 4654470335692893949
+    second: "Marco industrial dorado de p\xEDxeles_7"
+  - first:
+      213: -5938369432370142895
+    second: "Marco industrial dorado de p\xEDxeles_8"
+  - first:
+      213: 8996052610708221081
+    second: "Marco industrial dorado de p\xEDxeles_9"
+  - first:
+      213: 887425344909724603
+    second: "Marco industrial dorado de p\xEDxeles_10"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2126
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaa3a2104ee0f200800000000000000
+      internalID: 211931141444446911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_1"
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 691
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a036cf3276684cf60800000000000000
+      internalID: 8053709811188785930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_2"
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 693
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239041108460435b0800000000000000
+      internalID: -5389675947730138830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_3"
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 693
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af433dd172c8ed80800000000000000
+      internalID: -8221107325466619994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_4"
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 691
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd890865a6229c9a0800000000000000
+      internalID: -6212396370867742500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_5"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 15
+        width: 46
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114490ef71f276a10800000000000000
+      internalID: 1902541147680097297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_6"
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 21
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52fb5e7ab5702150800000000000000
+      internalID: 5845801760171225695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_7"
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe61902c10089040800000000000000
+      internalID: 4654470335692893949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_8"
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 17
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1512a8ec67ca69da0800000000000000
+      internalID: -5938369432370142895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_9"
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c2df1bf2668dc70800000000000000
+      internalID: 8996052610708221081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Marco industrial dorado de p\xEDxeles_10"
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbc50046a4c05c00800000000000000
+      internalID: 887425344909724603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Marco industrial dorado de p\xEDxeles_0": 211931141444446911
+      "Marco industrial dorado de p\xEDxeles_1": 8053709811188785930
+      "Marco industrial dorado de p\xEDxeles_10": 887425344909724603
+      "Marco industrial dorado de p\xEDxeles_2": -5389675947730138830
+      "Marco industrial dorado de p\xEDxeles_3": -8221107325466619994
+      "Marco industrial dorado de p\xEDxeles_4": -6212396370867742500
+      "Marco industrial dorado de p\xEDxeles_5": 1902541147680097297
+      "Marco industrial dorado de p\xEDxeles_6": 5845801760171225695
+      "Marco industrial dorado de p\xEDxeles_7": 4654470335692893949
+      "Marco industrial dorado de p\xEDxeles_8": -5938369432370142895
+      "Marco industrial dorado de p\xEDxeles_9": 8996052610708221081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

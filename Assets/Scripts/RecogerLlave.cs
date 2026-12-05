@@ -1,5 +1,4 @@
 using UnityEngine;
-
 public class RecogerLlave : MonoBehaviour
 {
     public string clavePlayerPrefs = "tieneLlaveInglesa";
@@ -13,6 +12,10 @@ public class RecogerLlave : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             recogida = true;
+            if (AudioManager.Instancia != null)
+            {
+                AudioManager.Instancia.SonidoRecoleccion();
+            }
 
             PlayerPrefs.SetInt(clavePlayerPrefs, 1);
             PlayerPrefs.Save();

@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
@@ -11,10 +12,12 @@ public class Laser : MonoBehaviour
 
     private Tilemap tilemap;
     private Color colorBase;
+    private bool danoAplicado = false;
 
     private void Awake()
     {
         tilemap = GetComponent<Tilemap>();
+
         if (tilemap != null)
         {
             colorBase = tilemap.color;
@@ -33,9 +36,23 @@ public class Laser : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (danoAplicado) return;
+
         if (collision.CompareTag("Player"))
         {
-            FindAnyObjectByType<NivelManager>().ReiniciarPorObstaculo();
+            NivelManager manager = FindAnyObjectByType<NivelManager>();
+
+            if (manager == null) return;
+
+            danoAplicado = true;
+
+            // Sonido exclusivo del laser
+            if (AudioManager.Instancia != null)
+            {
+                AudioManager.Instancia.SonidoElectrico();
+            }
+
+            manager.ReiniciarPorObstaculo();
         }
     }
 }

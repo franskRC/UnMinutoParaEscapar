@@ -6,7 +6,6 @@ using System.Collections;
 
 public class NivelManager : MonoBehaviour
 {
-    // UI Principal
     public TextMeshProUGUI textoTiempo;
     public TextMeshProUGUI textoProgreso;
     public TextMeshProUGUI textoVidas;
@@ -14,7 +13,10 @@ public class NivelManager : MonoBehaviour
     public GameObject textoVictoria;
     public GameObject fondoCartel;
 
-    // Iconos Estado (Arriba a la Derecha)
+    [Header("Cartel de victoria final")]
+    public GameObject cartelVictoria;
+    [Min(1f)] public float duracionVictoria = 5f;
+
     public Image iconoTarjeta;
     public Image iconoLlaveInglesa;
     public Image iconoMecanismo;
@@ -22,29 +24,51 @@ public class NivelManager : MonoBehaviour
     public Color colorActivo = new Color(0.2f, 1f, 0.45f, 1f);
     public Color colorPendiente = new Color(0.45f, 0.45f, 0.45f, 0.85f);
 
-    // Configuracion del Nivel
     public float tiempoRestante = 60f;
-    public int vidasIniciales = 3;
+    public int vidasIniciales = 5;
+    private static int vidasSesion = -1;
+    private static int ciclosSesion = 1;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ReiniciarSesion()
+    {
+        vidasSesion = -1;
+        ciclosSesion = 1;
+    }
+
+    private static void AlCargarEscena(Scene escena, LoadSceneMode modo)
+    {
+        if (escena.name == nombreMenuSesion) ReiniciarSesion();
+    }
+
+    private static string nombreMenuSesion = "Menu";
     public string escenaNivel1 = "Nivel1_Acceso";
     public string siguienteEscena = "Nivel2_Mantenimiento";
     public string escenaMenu = "Menu";
 
+    private Vector3 escalaTiempo;
+    private Image[] corazones;
+    [Header("Sprites de vidas")]
+    public Sprite corazonActivo;
+    public Sprite corazonVacio;
+    [Min(1f)] public float tamanoCorazon = 45f;
+    [Min(0f)] public float separacionCorazones = 7f;
+    private int ultimasVidas = -1;
     private int ciclosJugados;
     private int vidasRestantes;
     private int mecanismoReparado;
     private int generadorActivo;
     private bool juegoTerminado = false;
+    private int ultimoSegundoSonado = -1;
 
     private bool tarjetaEstabaActiva = false;
     private bool llaveInglesaEstabaActiva = false;
     private bool mecanismoEstabaActivo = false;
     private bool generadorEstabaActivo = false;
-
     void Awake()
     {
         ReiniciarEstadoObjetosNivel();
     }
-
     private void ReiniciarEstadoObjetosNivel()
     {
         PlayerPrefs.SetInt("tieneTarjeta", 0);
@@ -53,19 +77,28 @@ public class NivelManager : MonoBehaviour
         PlayerPrefs.SetInt("generadorActivo", 0);
         PlayerPrefs.Save();
     }
-
     void Start()
     {
         Time.timeScale = 1f;
-
-        ciclosJugados = PlayerPrefs.GetInt("ciclos", 1);
-        vidasRestantes = PlayerPrefs.GetInt("vidasRestantes", vidasIniciales);
-        if (vidasRestantes <= 0)
+        if (textoTiempo != null)
         {
-            vidasRestantes = vidasIniciales;
-            PlayerPrefs.SetInt("vidasRestantes", vidasRestantes);
-            PlayerPrefs.Save();
+            escalaTiempo = textoTiempo.transform.localScale;
+            textoTiempo.color = new Color32(255, 220, 121, 255);
         }
+
+        nombreMenuSesion = escenaMenu;
+        SceneManager.sceneLoaded -= AlCargarEscena;
+        SceneManager.sceneLoaded += AlCargarEscena;
+        if (vidasSesion <= 0)
+        {
+            vidasSesion = vidasIniciales;
+            ciclosSesion = 1;
+        }
+        ciclosJugados = ciclosSesion;
+        vidasRestantes = Mathf.Clamp(vidasSesion, 0, vidasIniciales);
+        PlayerPrefs.SetInt("vidasRestantes", vidasRestantes);
+        PlayerPrefs.SetInt("ciclos", ciclosJugados);
+        PlayerPrefs.Save();
 
         mecanismoReparado = PlayerPrefs.GetInt("mecanismoReparado", 0);
         generadorActivo = PlayerPrefs.GetInt("generadorActivo", 0);
@@ -82,8 +115,10 @@ public class NivelManager : MonoBehaviour
 
         if (textoAviso != null) textoAviso.SetActive(false);
         if (textoVictoria != null) textoVictoria.SetActive(false);
+        if (cartelVictoria != null) cartelVictoria.SetActive(false);
         if (fondoCartel != null) fondoCartel.SetActive(false);
 
+        CrearCorazones();
         ActualizarTextoProgreso();
         AplicarEstadoVisualIconos(tarjetaInicial, llaveInglesaInicial, mecInicial, genInicial, false);
     }
@@ -92,25 +127,36 @@ public class NivelManager : MonoBehaviour
     {
         if (juegoTerminado) return;
 
-        if (tiempoRestante > 0)
-        {
-            tiempoRestante -= Time.deltaTime;
-            if (textoTiempo != null)
-            {
-                textoTiempo.text = "Tiempo: " + Mathf.CeilToInt(tiempoRestante).ToString();
+        tiempoRestante = Mathf.Max(0f, tiempoRestante - Time.deltaTime);
+        int segundoActual = Mathf.CeilToInt(tiempoRestante);
 
-                if (tiempoRestante <= 5f)
+        if (tiempoRestante > 0f && tiempoRestante <= 10f)
+        {
+            if (segundoActual != ultimoSegundoSonado)
+            {
+                ultimoSegundoSonado = segundoActual;
+
+                if (AudioManager.Instancia != null)
                 {
-                    textoTiempo.color = Color.red;
+                    AudioManager.Instancia.SonidoCuentaRegresiva();
                 }
             }
         }
-        else
+        if (textoTiempo != null)
         {
-            StartCoroutine(ReiniciarCiclo("¡TIEMPO AGOTADO!"));
+            int totalCentesimas = Mathf.CeilToInt(tiempoRestante * 100f);
+            int minutos = totalCentesimas / 6000;
+            int segundos = (totalCentesimas / 100) % 60;
+            int centesimas = totalCentesimas % 100;
+            textoTiempo.text = $"{minutos:00}:{segundos:00}.{centesimas:00}";
+            textoTiempo.color = tiempoRestante <= 10f ? Color.red :
+                tiempoRestante <= 30f ? new Color(1f, 0.65f, 0.1f) : (Color)new Color32(255, 220, 121, 255);
+            textoTiempo.transform.localScale = escalaTiempo *
+                (tiempoRestante <= 10f ? 1f + Mathf.Sin(Time.time * 8f) * 0.12f : 1f);
         }
+        if (tiempoRestante <= 0f)
+            StartCoroutine(ReiniciarCiclo("¡TIEMPO AGOTADO!"));
     }
-
     public void ActualizarTextoProgreso()
     {
         if (textoProgreso != null)
@@ -118,10 +164,7 @@ public class NivelManager : MonoBehaviour
             textoProgreso.text = "Ciclo: " + ciclosJugados + " | Mecanismo: " + mecanismoReparado + "/1 | Energia: " + generadorActivo + "/1";
         }
 
-        if (textoVidas != null)
-        {
-            textoVidas.text = "Vidas: " + vidasRestantes;
-        }
+        ActualizarCorazones();
     }
 
     public void ActualizarIconosEstado()
@@ -174,13 +217,12 @@ public class NivelManager : MonoBehaviour
         mecanismoEstabaActivo = mecListo;
         generadorEstabaActivo = genListo;
     }
-
     private IEnumerator EfectoPulso(Image icono)
     {
         if (icono == null) yield break;
 
         Transform t = icono.transform;
-        Vector3 baseScale = Vector3.one;
+        Vector3 baseScale = t.localScale;
         Vector3 peakScale = baseScale * 1.25f;
 
         float duracion = 0.14f;
@@ -214,7 +256,6 @@ public class NivelManager : MonoBehaviour
         ActualizarTextoProgreso();
         ActualizarIconosEstado();
     }
-
     public void ReiniciarPorObstaculo()
     {
         if (!juegoTerminado)
@@ -227,22 +268,40 @@ public class NivelManager : MonoBehaviour
     {
         juegoTerminado = true;
 
-        MovimientoJugador jugador = FindAnyObjectByType<MovimientoJugador>();
-        if (jugador != null) jugador.Morir();
-        tiempoRestante = 0;
-        if (textoTiempo != null) textoTiempo.text = "Tiempo: 0";
-
-        ciclosJugados += 1;
-        vidasRestantes -= 1;
-
-        bool sinVidas = vidasRestantes <= 0;
-        if (sinVidas)
+        // Reproducir efecto de sonido
+        if (AudioManager.Instancia != null)
         {
-            vidasRestantes = vidasIniciales;
+            if (tiempoRestante <= 0f)
+            {
+                AudioManager.Instancia.SonidoTiempoAgotado();
+            }
+            else
+            {
+                AudioManager.Instancia.SonidoMuerte();
+            }
         }
 
+        MovimientoJugador jugador = FindAnyObjectByType<MovimientoJugador>();
+        if (jugador != null) jugador.Morir();
+
+        tiempoRestante = 0;
+
+        if (textoTiempo != null)
+        {
+            textoTiempo.text = "00:00.00";
+            textoTiempo.color = Color.red;
+            textoTiempo.transform.localScale = escalaTiempo;
+        }
+
+        ciclosJugados += 1;
+        vidasRestantes = Mathf.Max(0, vidasRestantes - 1);
+
+        bool sinVidas = vidasRestantes <= 0;
+
+        vidasSesion = sinVidas ? -1 : vidasRestantes;
+        ciclosSesion = sinVidas ? 1 : ciclosJugados;
         PlayerPrefs.SetInt("ciclos", ciclosJugados);
-        PlayerPrefs.SetInt("vidasRestantes", vidasRestantes);
+        PlayerPrefs.SetInt("vidasRestantes", sinVidas ? vidasIniciales : vidasRestantes);
         ReiniciarEstadoObjetosNivel();
 
         mecanismoReparado = 0;
@@ -271,7 +330,6 @@ public class NivelManager : MonoBehaviour
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
     }
-
     public void CompletarNivel()
     {
         if (!juegoTerminado)
@@ -279,7 +337,6 @@ public class NivelManager : MonoBehaviour
             StartCoroutine(VictoriaRutina());
         }
     }
-
     IEnumerator VictoriaRutina()
     {
         juegoTerminado = true;
@@ -287,27 +344,129 @@ public class NivelManager : MonoBehaviour
 
         bool esUltimoNivel = SceneManager.GetActiveScene().name == "Nivel3_Salida";
 
-        if (textoVictoria != null)
+        if (AudioManager.Instancia != null)
         {
-            TextMeshProUGUI txtVictoria = textoVictoria.GetComponent<TextMeshProUGUI>();
-            if (txtVictoria != null && esUltimoNivel)
-            {
-                txtVictoria.text = "¡ESCAPASTE DEL LABORATORIO!";
-            }
-
-            if (fondoCartel != null) fondoCartel.SetActive(true);
-            textoVictoria.SetActive(true);
+            if (esUltimoNivel) AudioManager.Instancia.SonidoVictoria();
+            else AudioManager.Instancia.SonidoPuerta();
         }
 
-        yield return new WaitForSeconds(2.5f);
+        if (esUltimoNivel && cartelVictoria != null)
+        {
+            if (textoVictoria != null) textoVictoria.SetActive(false);
+            if (fondoCartel != null) fondoCartel.SetActive(false);
+            cartelVictoria.transform.SetAsLastSibling();
+            yield return StartCoroutine(AnimarCartelVictoria());
+        }
+        else
+        {
+            if (textoVictoria != null)
+            {
+                TextMeshProUGUI txtVictoria = textoVictoria.GetComponent<TextMeshProUGUI>();
+                if (txtVictoria != null && esUltimoNivel)
+                    txtVictoria.text = "¡ESCAPASTE DEL LABORATORIO!";
+                if (fondoCartel != null) fondoCartel.SetActive(true);
+                textoVictoria.SetActive(true);
+            }
+            yield return new WaitForSeconds(2.5f);
+        }
 
         if (esUltimoNivel)
         {
+            ReiniciarSesion();
             SceneManager.LoadScene(escenaMenu);
         }
         else if (!string.IsNullOrEmpty(siguienteEscena))
-        {
             SceneManager.LoadScene(siguienteEscena);
+    }
+    private IEnumerator AnimarCartelVictoria()
+    {
+        Transform cartel = cartelVictoria.transform;
+        Vector3 escalaBase = cartel.localScale;
+        cartel.localScale = Vector3.zero;
+        cartelVictoria.SetActive(true);
+        float tiempo = 0f;
+        while (tiempo < duracionVictoria)
+        {
+            float factor;
+            if (tiempo < 0.4f)
+                factor = Mathf.SmoothStep(0f, 1.15f, tiempo / 0.4f);
+            else if (tiempo < 0.65f)
+                factor = Mathf.SmoothStep(1.15f, 1f, (tiempo - 0.4f) / 0.25f);
+            else
+                factor = 1f + Mathf.Sin((tiempo - 0.65f) * 5f) * 0.035f;
+            cartel.localScale = escalaBase * factor;
+            tiempo += Time.unscaledDeltaTime;
+            yield return null;
         }
+        cartel.localScale = escalaBase;
+    }
+
+    private void CrearCorazones()
+    {
+        if (textoVidas == null) return;
+
+        if (corazonActivo == null || corazonVacio == null)
+        {
+            Debug.LogWarning("Asigna ambos sprites de vidas en NivelManager.", this);
+            return;
+        }
+
+        textoVidas.enabled = false;
+
+        corazones = new Image[vidasIniciales];
+
+        for (int i = 0; i < vidasIniciales; i++)
+        {
+            GameObject objeto = new GameObject(
+                "Corazon_" + (i + 1),
+                typeof(RectTransform),
+                typeof(Image));
+
+            objeto.transform.SetParent(
+                textoVidas.transform, false);
+
+            Image imagen = objeto.GetComponent<Image>();
+
+            imagen.sprite = corazonActivo;
+            imagen.preserveAspect = true;
+            imagen.color = Color.white;
+            imagen.raycastTarget = false;
+
+            RectTransform rect = imagen.rectTransform;
+
+            rect.anchorMin = new Vector2(0f, 0.5f);
+            rect.anchorMax = new Vector2(0f, 0.5f);
+            rect.pivot = new Vector2(0.5f, 0.5f);
+            rect.sizeDelta = new Vector2(tamanoCorazon, tamanoCorazon);
+
+            rect.anchoredPosition =
+                new Vector2(tamanoCorazon / 2f + i * (tamanoCorazon + separacionCorazones), 0f);
+
+            corazones[i] = imagen;
+        }
+    }
+    private void ActualizarCorazones()
+    {
+        if (corazones == null)
+        {
+            if (textoVidas != null) textoVidas.text = "Vidas: " + vidasRestantes;
+            return;
+        }
+
+        for (int i = 0; i < corazones.Length; i++)
+        {
+            bool activo = i < vidasRestantes;
+
+            corazones[i].sprite = activo ? corazonActivo : corazonVacio;
+            corazones[i].color = Color.white;
+
+            if (ultimasVidas >= 0 &&
+                i >= vidasRestantes &&
+                i < ultimasVidas)
+            {
+                StartCoroutine(EfectoPulso(corazones[i]));
+            }
+        }
+        ultimasVidas = vidasRestantes;
     }
 }

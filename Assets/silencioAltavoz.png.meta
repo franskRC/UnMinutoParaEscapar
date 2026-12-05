@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 4e3a8e2b711480b4cadac795b59b4a1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3548505451159052850
+    second: silencioAltavoz_0
+  - first:
+      213: -3589642021368304276
+    second: silencioAltavoz_1
+  - first:
+      213: 1921415072296523201
+    second: silencioAltavoz_2
+  - first:
+      213: -5740877267440396563
+    second: silencioAltavoz_3
+  - first:
+      213: 5719223697793894288
+    second: silencioAltavoz_4
+  - first:
+      213: 6310437515189745851
+    second: silencioAltavoz_5
+  - first:
+      213: 7585924845746030754
+    second: silencioAltavoz_6
+  - first:
+      213: 3673768419997160611
+    second: silencioAltavoz_7
+  - first:
+      213: 931671471588153892
+    second: silencioAltavoz_8
+  - first:
+      213: -7692732644104704448
+    second: silencioAltavoz_9
+  - first:
+      213: 2241476991311937329
+    second: silencioAltavoz_10
+  - first:
+      213: -2112885946550491086
+    second: silencioAltavoz_11
+  - first:
+      213: -8314238778369187651
+    second: silencioAltavoz_12
+  - first:
+      213: 3468283787324970092
+    second: silencioAltavoz_13
+  - first:
+      213: -3824568705741414329
+    second: silencioAltavoz_14
+  - first:
+      213: 9041475289896914434
+    second: silencioAltavoz_15
+  - first:
+      213: 5656865004795451835
+    second: silencioAltavoz_16
+  - first:
+      213: 5413068623357122591
+    second: silencioAltavoz_17
+  - first:
+      213: 1007308012819825817
+    second: silencioAltavoz_18
+  - first:
+      213: 4358397909423100976
+    second: silencioAltavoz_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: silencioAltavoz_0
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1141
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd902cc71d21cec0800000000000000
+      internalID: -3548505451159052850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_1
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1165
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6de68da9970f2ec0800000000000000
+      internalID: -3589642021368304276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 785
+        width: 37
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5d05204dc3aaa10800000000000000
+      internalID: 1921415072296523201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_3
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 50
+        width: 1195
+        height: 1087
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6991faa8e4450b0800000000000000
+      internalID: -5740877267440396563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 509
+        width: 121
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0974002c6a3ce5f40800000000000000
+      internalID: 5719223697793894288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 459
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8fe266c7d239750800000000000000
+      internalID: 6310437515189745851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_6
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 361
+        width: 21
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8808b847e964960800000000000000
+      internalID: 7585924845746030754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_7
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 329
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a49afcd9e8dbf230800000000000000
+      internalID: 3673768419997160611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_8
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 92
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a90676446fdec00800000000000000
+      internalID: 931671471588153892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 82
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e66140b6ced3590800000000000000
+      internalID: -7692732644104704448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_10
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 48
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ffb5f92735b1f10800000000000000
+      internalID: 2241476991311937329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_11
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 39
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23861f81d658da2e0800000000000000
+      internalID: -2112885946550491086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_12
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 50
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0e68db1e3ed9c80800000000000000
+      internalID: -8314238778369187651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_13
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 31
+        width: 83
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6450c39ab1d12030800000000000000
+      internalID: 3468283787324970092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_14
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 62
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740253b86076ceac0800000000000000
+      internalID: -3824568705741414329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_15
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 48
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e07c35fd5c97d70800000000000000
+      internalID: 9041475289896914434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_16
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 52
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9db2120c8318e40800000000000000
+      internalID: 5656865004795451835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_17
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 48
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f189308bb351f1b40800000000000000
+      internalID: 5413068623357122591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_18
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 31
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994c78bfc4daafd00800000000000000
+      internalID: 1007308012819825817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silencioAltavoz_19
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 31
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03418fc8ec32c7c30800000000000000
+      internalID: 4358397909423100976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      silencioAltavoz_0: -3548505451159052850
+      silencioAltavoz_1: -3589642021368304276
+      silencioAltavoz_10: 2241476991311937329
+      silencioAltavoz_11: -2112885946550491086
+      silencioAltavoz_12: -8314238778369187651
+      silencioAltavoz_13: 3468283787324970092
+      silencioAltavoz_14: -3824568705741414329
+      silencioAltavoz_15: 9041475289896914434
+      silencioAltavoz_16: 5656865004795451835
+      silencioAltavoz_17: 5413068623357122591
+      silencioAltavoz_18: 1007308012819825817
+      silencioAltavoz_19: 4358397909423100976
+      silencioAltavoz_2: 1921415072296523201
+      silencioAltavoz_3: -5740877267440396563
+      silencioAltavoz_4: 5719223697793894288
+      silencioAltavoz_5: 6310437515189745851
+      silencioAltavoz_6: 7585924845746030754
+      silencioAltavoz_7: 3673768419997160611
+      silencioAltavoz_8: 931671471588153892
+      silencioAltavoz_9: -7692732644104704448
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
