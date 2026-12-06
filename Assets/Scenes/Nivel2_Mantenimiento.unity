@@ -1463,7 +1463,7 @@ Tilemap:
       - {fileID: -781294158744790408, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
       - {fileID: 9061651696941551919, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
       - {fileID: -781294158744790408, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
-      m_AnimationSpeed: 2.348607
+      m_AnimationSpeed: 1.505576
       m_AnimationTimeOffset: 0
       m_Flags: 0
   m_TileAssetArray:
@@ -3127,7 +3127,7 @@ ParticleSystemRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
@@ -3432,7 +3432,7 @@ ParticleSystem:
     serializedVersion: 6
     enabled: 1
     type: 4
-    angle: 25
+    angle: 20
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 1
@@ -3482,7 +3482,7 @@ ParticleSystem:
     sphericalDirectionAmount: 0
     randomPositionAmount: 0
     radius:
-      value: 1
+      value: 0.1
       mode: 0
       spread: 0
       speed:
@@ -5353,13 +5353,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 955133174}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -90, y: 0, z: 0}
+  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -2.47, y: 0.99, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!1 &1073874901
 GameObject:
   m_ObjectHideFlags: 0
@@ -7649,7 +7649,7 @@ Tilemap:
       - {fileID: -781294158744790408, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
       - {fileID: 9061651696941551919, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
       - {fileID: -781294158744790408, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
-      m_AnimationSpeed: 1.8207676
+      m_AnimationSpeed: 2.9727125
       m_AnimationTimeOffset: 0
       m_Flags: 0
   m_TileAssetArray:
@@ -8064,7 +8064,7 @@ Tilemap:
       - {fileID: -781294158744790408, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
       - {fileID: 9061651696941551919, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
       - {fileID: -781294158744790408, guid: d43b26a6658c89841b5c956dd211efae, type: 3}
-      m_AnimationSpeed: 1.8453767
+      m_AnimationSpeed: 2.4915903
       m_AnimationTimeOffset: 0
       m_Flags: 0
   m_TileAssetArray:
